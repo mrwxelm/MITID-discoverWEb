@@ -1,0 +1,36 @@
+body {
+
+    background-color: beige;
+    color:darkred;
+}
+
+h2 {
+    background-color:lightsteelblue;
+    
+    padding: 3em 0em 5em 1em;
+    margin: 5em;
+} 
+
+img{
+    width: 30%;
+}
+
+#second {
+    text-decoration: underline;
+
+}
+
+#container{
+    background-color: lightsteelblue;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.box{
+    width: 150px;
+    height: 150px;
+    background-color: darkred;
+    border: solid 3px lightsteelblue;
+}
